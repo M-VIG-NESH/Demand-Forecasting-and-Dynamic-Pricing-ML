@@ -174,7 +174,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👨‍💻 Author
 
-- [@Vignesh](https://github.com/M-VIG-NESH)
+- [Vignesh](https://github.com/M-VIG-NESH)
 
 ## 🙏 Acknowledgments
 
